@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yell Store | Top Up & Streaming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #0f0a1f; color: #e2e8f0; }
+        .purple-gradient { background: linear-gradient(135deg, #6b21a8 0%, #3b0764 100%); }
+        .card-dark { background-color: #1e1b4b; border: 1px solid #4c1d95; transition: 0.3s; }
+        .card-dark:hover { transform: translateY(-5px); border-color: #a855f7; }
+    </style>
+</head>
+<body>
+
+    <nav class="p-4 border-b border-purple-900 sticky top-0 bg-[#0f0a1f] z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-purple-500 tracking-wider">YELL STORE</h1>
+            <div class="space-x-6 hidden md:flex">
+                <a href="#" class="hover:text-purple-400">Home</a>
+                <a href="#layanan" class="hover:text-purple-400">Layanan</a>
+                <a href="https://wa.me/6285124706417" class="bg-purple-600 px-4 py-2 rounded-lg text-sm">Hubungi CS</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-16 px-4 text-center purple-gradient">
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Solusi Digital Tercepat & Terpercaya</h2>
+        <p class="text-purple-200 mb-8">Top Up Game, Akun Streaming, dan Jasa Website dalam satu pintu.</p>
+        <a href="#layanan" class="bg-white text-purple-900 px-8 py-3 rounded-full font-bold hover:bg-purple-200 transition">Mulai Belanja</a>
+    </header>
+
+    <section id="layanan" class="container mx-auto py-16 px-4">
+        <h3 class="text-3xl font-bold mb-10 text-center border-b-2 border-purple-600 w-fit mx-auto pb-2">Layanan Kami</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="card-dark p-6 rounded-2xl">
+                <div class="text-purple-500 text-4xl mb-4"><i class="fas fa-play-circle"></i></div>
+                <h4 class="text-xl font-bold mb-2">Akun Streaming</h4>
+                <p class="text-gray-400 text-sm mb-4">Netflix, Spotify, Youtube Premium, Disney+ dengan harga miring.</p>
+                <button onclick="order('Streaming')" class="w-full py-2 bg-purple-600 rounded-lg hover:bg-purple-700">Order Sekarang</button>
+            </div>
+
+            <div class="card-dark p-6 rounded-2xl">
+                <div class="text-purple-500 text-4xl mb-4"><i class="fas fa-code"></i></div>
+                <h4 class="text-xl font-bold mb-2">Jasa Bikin Website</h4>
+                <p class="text-gray-400 text-sm mb-4">Landing page, E-Commerce, atau Company Profile profesional.</p>
+                <button onclick="order('Jasa Website')" class="w-full py-2 bg-purple-600 rounded-lg hover:bg-purple-700">Konsultasi</button>
+            </div>
+
+            <div class="card-dark p-6 rounded-2xl">
+                <div class="text-purple-500 text-4xl mb-4"><i class="fas fa-gamepad"></i></div>
+                <h4 class="text-xl font-bold mb-2">Top Up Game</h4>
+                <p class="text-gray-400 text-sm mb-4">Mobile Legends, Free Fire, Valorant. Proses otomatis 24 jam.</p>
+                <button onclick="order('Top Up Game')" class="w-full py-2 bg-purple-600 rounded-lg hover:bg-purple-700">Top Up</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-10 text-center border-t border-purple-900">
+        <p class="text-gray-500 mb-4">&copy; 2026 Yell Store. All Rights Reserved.</p>
+        <div class="flex justify-center space-x-4">
+            <a href="https://wa.me/6285124706417" class="text-purple-500 hover:text-white"><i class="fab fa-whatsapp fa-2x"></i></a>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6285124706417" class="fixed bottom-6 right-6 bg-green-600 p-4 rounded-full shadow-lg hover:bg-green-700 transition z-50">
+        <i class="fab fa-whatsapp text-white text-2xl"></i>
+    </a>
+
+    <script>
+        function order(produk) {
+            const phoneNumber = "6285124706417";
+            const message = encodeURIComponent(`Halo Yell Store, saya ingin order: ${produk}.\nMohon info detailnya.`);
+            window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
+        }
+    </script>
+
+</body>
+</html>
